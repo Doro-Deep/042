@@ -1,0 +1,21 @@
+email,name,company,position,phone,group
+zhangsan@example.com,张三,科技有限公司,技术总监,13800138001,客户
+lisi@example.com,李四,创新科技,产品经理,13800138002,客户
+wangwu@example.com,王五,未来企业,市场总监,13800138003,合作伙伴
+zhaoliu@example.com,赵六,云端服务,运营经理,13800138004,客户
+qianqi@example.com,钱七,数据科技,数据分析师,13800138005,测试
+sunba@example.com,孙八,智能系统,架构师,13800138006,测试
+zhoujiu@example.com,周九,网络科技,前端工程师,13800138007,客户
+wushi@example.com,吴十,软件开发,后端工程师,13800138008,合作伙伴
+
+# CSV文件格式说明：
+# 1. 第一行为表头（字段名）
+# 2. email为必填字段，其他为可选
+# 3. 支持的字段：
+#    - email: 邮箱地址（必填）
+#    - name: 姓名
+#    - company: 公司
+#    - position: 职位
+#    - phone: 电话
+#    - group: 分组（用于批量发送时筛选）
+# 4. 支持自定义字段：添加任意列作为自定义字段

@@ -1,0 +1,33 @@
+{
+    "email": {
+        "smtp_server": "smtp.example.com",
+        "smtp_port": 587,
+        "smtp_ssl": true,
+        "smtp_tls": true,
+        "email_address": "your_email@example.com",
+        "email_password": "your_password_or_app_token",
+        "sender_name": "智能邮件系统",
+        "reply_to": "support@example.com",
+        "max_retries": 3,
+        "retry_delay": 5,
+        "timeout": 30,
+        "max_connections": 10
+    },
+    "system": {
+        "data_dir": "./data",
+        "templates_dir": "./templates",
+        "logs_dir": "./logs",
+        "attachments_dir": "./attachments",
+        "recipients_file": "./data/recipients.csv",
+        "templates_file": "./data/templates.json",
+        "logs_file": "./logs/email_system.log",
+        "send_logs_file": "./logs/send_logs.json",
+        "send_interval": 1.0,
+        "batch_size": 50,
+        "batch_delay": 5.0,
+        "enable_open_tracking": true,
+        "tracking_server_host": "0.0.0.0",
+        "tracking_server_port": 8080,
+        "log_level": "INFO"
+    }
+}
